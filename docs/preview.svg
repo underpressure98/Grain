@@ -1,0 +1,419 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0800"/>
+      <stop offset="50%" style="stop-color:#110e00"/>
+      <stop offset="100%" style="stop-color:#160f00"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#d4a017"/>
+      <stop offset="100%" style="stop-color:#f0c040"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#d4a017;stop-opacity:0"/>
+      <stop offset="20%" style="stop-color:#d4a017;stop-opacity:1"/>
+      <stop offset="80%" style="stop-color:#f0c040;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#f0c040;stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1400;stop-opacity:0.95"/>
+      <stop offset="100%" style="stop-color:#0d0900;stop-opacity:0.8"/>
+    </linearGradient>
+    <linearGradient id="fieldBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4a7c3f"/>
+      <stop offset="100%" style="stop-color:#d4a017"/>
+    </linearGradient>
+    <linearGradient id="bullGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#d4a017;stop-opacity:0.1"/>
+      <stop offset="100%" style="stop-color:#d4a017;stop-opacity:0.6"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="ambient">
+      <feGaussianBlur stdDeviation="60"/>
+    </filter>
+    <clipPath id="clip"><rect width="1200" height="630"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <!-- BG -->
+    <rect width="1200" height="630" fill="url(#bg)"/>
+
+    <!-- Ambient grain field glow -->
+    <ellipse cx="250" cy="200" rx="400" ry="280" fill="#d4a017" opacity="0.04" filter="url(#ambient)"/>
+    <ellipse cx="950" cy="430" rx="350" ry="250" fill="#c45c1a" opacity="0.05" filter="url(#ambient)"/>
+
+    <!-- Scanline texture -->
+    <g opacity="0.025" stroke="#d4a017" stroke-width="0.4">
+      <line x1="0" y1="80" x2="1200" y2="80"/><line x1="0" y1="160" x2="1200" y2="160"/>
+      <line x1="0" y1="240" x2="1200" y2="240"/><line x1="0" y1="320" x2="1200" y2="320"/>
+      <line x1="0" y1="400" x2="1200" y2="400"/><line x1="0" y1="480" x2="1200" y2="480"/>
+      <line x1="0" y1="560" x2="1200" y2="560"/>
+      <line x1="120" y1="0" x2="120" y2="630"/><line x1="240" y1="0" x2="240" y2="630"/>
+      <line x1="360" y1="0" x2="360" y2="630"/><line x1="480" y1="0" x2="480" y2="630"/>
+      <line x1="600" y1="0" x2="600" y2="630"/><line x1="720" y1="0" x2="720" y2="630"/>
+      <line x1="840" y1="0" x2="840" y2="630"/><line x1="960" y1="0" x2="960" y2="630"/>
+      <line x1="1080" y1="0" x2="1080" y2="630"/>
+    </g>
+
+    <!-- TOPBAR -->
+    <rect width="1200" height="46" fill="#0a0800" opacity="0.96"/>
+    <rect y="46" width="1200" height="1.5" fill="url(#accentLine)" opacity="0.8"/>
+
+    <!-- Logo -->
+    <rect x="18" y="11" width="24" height="24" rx="3" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" filter="url(#glow)"/>
+    <text x="30" y="27" font-family="monospace" font-size="11" fill="#d4a017" text-anchor="middle" font-weight="bold">⬡</text>
+    <text x="52" y="29" font-family="'Courier New',monospace" font-size="15" font-weight="bold" fill="#f0c040" letter-spacing="3" filter="url(#glow)">$GRAIN</text>
+    <rect x="130" y="17" width="86" height="14" rx="7" fill="#d4a017" opacity="0.12" stroke="#d4a017" stroke-width="0.5" stroke-opacity="0.4"/>
+    <text x="173" y="27.5" font-family="monospace" font-size="8" fill="#d4a017" text-anchor="middle" letter-spacing="1">PROOF-OF-INFERENCE</text>
+
+    <!-- Nav -->
+    <rect x="260" y="15" width="64" height="16" rx="8" fill="#d4a017" opacity="0.18" stroke="#d4a017" stroke-width="0.5" stroke-opacity="0.5"/>
+    <text x="292" y="26.5" font-family="monospace" font-size="8" fill="#f0c040" text-anchor="middle">Overview</text>
+    <text x="376" y="26.5" font-family="monospace" font-size="8" fill="#6b5e30" text-anchor="middle">Epoch</text>
+    <text x="444" y="26.5" font-family="monospace" font-size="8" fill="#6b5e30" text-anchor="middle">Fields</text>
+    <text x="510" y="26.5" font-family="monospace" font-size="8" fill="#6b5e30" text-anchor="middle">Ranks</text>
+    <text x="572" y="26.5" font-family="monospace" font-size="8" fill="#6b5e30" text-anchor="middle">Manual</text>
+
+    <!-- Status right -->
+    <circle cx="920" cy="23" r="3.5" fill="#6ab04c" filter="url(#glow)"/>
+    <text x="929" y="27" font-family="monospace" font-size="8" fill="#6ab04c">Base Mainnet · live</text>
+    <rect x="1040" y="13" width="48" height="20" rx="10" fill="#d4a017" opacity="0.15" stroke="#d4a017" stroke-width="0.5" stroke-opacity="0.4"/>
+    <text x="1064" y="26.5" font-family="monospace" font-size="8" fill="#f0c040" text-anchor="middle">Base</text>
+    <rect x="1098" y="13" width="88" height="20" rx="4" fill="#d4a017" opacity="0.08" stroke="#d4a017" stroke-width="0.5" stroke-opacity="0.2"/>
+    <text x="1142" y="26.5" font-family="monospace" font-size="8" fill="#d4a017" opacity="0.7" text-anchor="middle">epoch 12 · bull ↑</text>
+
+    <!-- ═══════════════ HERO LEFT ═══════════════ -->
+    <text x="20" y="95" font-family="monospace" font-size="9" fill="#6b5e30" letter-spacing="2">PROOF-OF-INFERENCE HARVESTING ON BASE</text>
+    <text x="18" y="158" font-family="'Courier New',monospace" font-size="72" font-weight="bold" fill="#f0c040" letter-spacing="6" filter="url(#glow)">$GRAIN</text>
+    <text x="20" y="180" font-family="monospace" font-size="10" fill="#6b5e30" letter-spacing="2">HARVEST INFERENCE · EARN $GRAIN · WATCH GEOPOLITICS MOVE YOUR YIELD</text>
+
+    <!-- Stat chips under hero text -->
+    <rect x="20" y="194" width="100" height="20" rx="4" fill="#d4a017" opacity="0.12" stroke="#d4a017" stroke-width="0.5" stroke-opacity="0.3"/>
+    <text x="70" y="207.5" font-family="monospace" font-size="8" fill="#d4a017" text-anchor="middle" letter-spacing="1">1,240 HARVESTERS</text>
+    <rect x="128" y="194" width="82" height="20" rx="4" fill="#d4a017" opacity="0.12" stroke="#d4a017" stroke-width="0.5" stroke-opacity="0.3"/>
+    <text x="169" y="207.5" font-family="monospace" font-size="8" fill="#d4a017" text-anchor="middle" letter-spacing="1">EPOCH 12 LIVE</text>
+    <rect x="218" y="194" width="72" height="20" rx="4" fill="#6ab04c" opacity="0.12" stroke="#6ab04c" stroke-width="0.5" stroke-opacity="0.3"/>
+    <text x="254" y="207.5" font-family="monospace" font-size="8" fill="#6ab04c" text-anchor="middle" letter-spacing="1">BULL 1.25×</text>
+    <rect x="298" y="194" width="68" height="20" rx="4" fill="#d4a017" opacity="0.12" stroke="#d4a017" stroke-width="0.5" stroke-opacity="0.3"/>
+    <text x="332" y="207.5" font-family="monospace" font-size="8" fill="#d4a017" text-anchor="middle" letter-spacing="1">BASE 8453</text>
+
+    <!-- Divider -->
+    <line x1="18" y1="226" x2="420" y2="226" stroke="#2a2000" stroke-width="1"/>
+
+    <!-- Protocol loop diagram -->
+    <text x="20" y="248" font-family="monospace" font-size="8" fill="#6b5e30" letter-spacing="2">PROTOCOL FLOW</text>
+
+    <!-- Flow boxes -->
+    <g font-family="monospace" font-size="8">
+      <rect x="20" y="256" width="60" height="36" rx="4" fill="#1a1400" stroke="#3d2e00" stroke-width="1"/>
+      <text x="50" y="271" fill="#d4a017" text-anchor="middle" font-size="8">STAKE</text>
+      <text x="50" y="283" fill="#6b5e30" text-anchor="middle" font-size="7">$GRAIN</text>
+
+      <line x1="82" y1="274" x2="98" y2="274" stroke="#3d2e00" stroke-width="1.5"/>
+      <polygon points="96,271 102,274 96,277" fill="#3d2e00"/>
+
+      <rect x="100" y="256" width="60" height="36" rx="4" fill="#1a1400" stroke="#3d2e00" stroke-width="1"/>
+      <text x="130" y="271" fill="#d4a017" text-anchor="middle" font-size="8">AUTH</text>
+      <text x="130" y="283" fill="#6b5e30" text-anchor="middle" font-size="7">WALLET</text>
+
+      <line x1="162" y1="274" x2="178" y2="274" stroke="#3d2e00" stroke-width="1.5"/>
+      <polygon points="176,271 182,274 176,277" fill="#3d2e00"/>
+
+      <rect x="180" y="256" width="60" height="36" rx="4" fill="#1a1400" stroke="#3d2e00" stroke-width="1"/>
+      <text x="210" y="271" fill="#d4a017" text-anchor="middle" font-size="8">WORK</text>
+      <text x="210" y="283" fill="#6b5e30" text-anchor="middle" font-size="7">FIELD</text>
+
+      <line x1="242" y1="274" x2="258" y2="274" stroke="#3d2e00" stroke-width="1.5"/>
+      <polygon points="256,271 262,274 256,277" fill="#3d2e00"/>
+
+      <rect x="260" y="256" width="60" height="36" rx="4" fill="#1a1400" stroke="#3d2e00" stroke-width="1"/>
+      <text x="290" y="271" fill="#d4a017" text-anchor="middle" font-size="8">REFINE</text>
+      <text x="290" y="283" fill="#6b5e30" text-anchor="middle" font-size="7">BUSHELS</text>
+
+      <line x1="322" y1="274" x2="338" y2="274" stroke="#3d2e00" stroke-width="1.5"/>
+      <polygon points="336,271 342,274 336,277" fill="#3d2e00"/>
+
+      <rect x="340" y="256" width="60" height="36" rx="4" fill="#d4a017" opacity="0.2" stroke="#d4a017" stroke-width="1" stroke-opacity="0.6" filter="url(#glow)"/>
+      <text x="370" y="271" fill="#f0c040" text-anchor="middle" font-size="8">CLAIM</text>
+      <text x="370" y="283" fill="#d4a017" text-anchor="middle" font-size="7">$GRAIN</text>
+    </g>
+
+    <!-- ═══════════════ CENTER: ORACLE + FIELDS ═══════════════ -->
+
+    <!-- Oracle panel -->
+    <rect x="430" y="60" width="380" height="258" rx="5" fill="url(#cardGrad)" stroke="#3d2e00" stroke-width="0.5" stroke-opacity="0.8"/>
+    <rect x="430" y="60" width="380" height="30" rx="5" fill="#d4a017" opacity="0.07"/>
+    <circle cx="448" cy="75" r="4" fill="#ff5f57"/><circle cx="462" cy="75" r="4" fill="#febc2e"/><circle cx="476" cy="75" r="4" fill="#28c840"/>
+    <text x="506" y="79" font-family="monospace" font-size="8" fill="#d4a017" opacity="0.7">cbot wheat oracle · live</text>
+
+    <!-- Price big display -->
+    <text x="448" y="130" font-family="'Courier New',monospace" font-size="48" font-weight="bold" fill="#f0c040" letter-spacing="2" filter="url(#glow)">$5.84</text>
+    <text x="448" y="148" font-family="monospace" font-size="8" fill="#6b5e30" letter-spacing="2">PER BUSHEL · CHICAGO BOARD OF TRADE</text>
+
+    <!-- Band badge -->
+    <rect x="448" y="158" width="70" height="18" rx="9" fill="#6ab04c" opacity="0.2" stroke="#6ab04c" stroke-width="0.8" stroke-opacity="0.7"/>
+    <circle cx="460" cy="167" r="3" fill="#6ab04c" filter="url(#glow)"/>
+    <text x="476" y="170.5" font-family="monospace" font-size="8" fill="#6ab04c" letter-spacing="1">● BULL</text>
+
+    <!-- Multiplier -->
+    <rect x="448" y="183" width="200" height="48" rx="4" fill="#d4a017" opacity="0.07" stroke="#d4a017" stroke-width="0.5" stroke-opacity="0.3"/>
+    <rect x="448" y="183" width="3" height="48" rx="1" fill="url(#goldGrad)" filter="url(#glow)"/>
+    <text x="460" y="202" font-family="'Courier New',monospace" font-size="28" font-weight="bold" fill="#f0c040" filter="url(#glow)">1.25×</text>
+    <text x="460" y="222" font-family="monospace" font-size="8" fill="#6b5e30" letter-spacing="1">EPOCH MULTIPLIER · BULL BAND ACTIVE</text>
+
+    <!-- Band thresholds -->
+    <text x="448" y="248" font-family="monospace" font-size="8" fill="#6b5e30">Bear &lt;$5.00 → 0.75×  ·  Neutral $5.00–$5.50 → 1.00×</text>
+    <text x="448" y="262" font-family="monospace" font-size="8" fill="#d4a017" opacity="0.6">Bull &gt;$5.50 → 1.25×  ·  Crisis &gt;$7.00 → 1.75×</text>
+    <circle cx="652" cy="258" r="3" fill="#d4a017" opacity="0.6" filter="url(#glow)"/>
+    <text x="662" y="261.5" font-family="monospace" font-size="8" fill="#d4a017" opacity="0.5">← you are here</text>
+
+    <!-- Price sparkline -->
+    <polyline points="448,305 470,298 492,302 514,295 536,290 558,284 580,278 602,282 624,275 646,270 668,265 690,260 712,255 734,248 756,243 778,238 800,232"
+      fill="none" stroke="#d4a017" stroke-width="1.5" opacity="0.5"/>
+    <polyline points="448,305 470,298 492,302 514,295 536,290 558,284 580,278 602,282 624,275 646,270 668,265 690,260 712,255 734,248 756,243 778,238 800,232"
+      fill="none" stroke="url(#goldGrad)" stroke-width="2.5" filter="url(#glow)"/>
+    <polygon points="448,305 470,298 492,302 514,295 536,290 558,284 580,278 602,282 624,275 646,270 668,265 690,260 712,255 734,248 756,243 778,238 800,232 800,315 448,315"
+      fill="url(#bullGrad)" opacity="0.4"/>
+    <text x="448" y="326" font-family="monospace" font-size="7" fill="#3d2e00">90d</text>
+    <text x="620" y="326" font-family="monospace" font-size="7" fill="#3d2e00">45d</text>
+    <text x="790" y="326" font-family="monospace" font-size="7" fill="#3d2e00">now</text>
+
+    <!-- ═══════════════ RIGHT: LIVE FIELDS ═══════════════ -->
+    <rect x="826" y="60" width="358" height="258" rx="5" fill="url(#cardGrad)" stroke="#3d2e00" stroke-width="0.5" stroke-opacity="0.8"/>
+    <rect x="826" y="60" width="358" height="30" rx="5" fill="#d4a017" opacity="0.07"/>
+    <circle cx="844" cy="75" r="4" fill="#ff5f57"/><circle cx="858" cy="75" r="4" fill="#febc2e"/><circle cx="872" cy="75" r="4" fill="#28c840"/>
+    <text x="902" y="79" font-family="monospace" font-size="8" fill="#d4a017" opacity="0.7">live fields · epoch 12</text>
+    <circle cx="1158" cy="75" r="3" fill="#6ab04c" filter="url(#glow)"/>
+    <text x="1166" y="78.5" font-family="monospace" font-size="7" fill="#6ab04c">live</text>
+
+    <!-- Field col headers -->
+    <text x="840" y="106" font-family="monospace" font-size="7.5" fill="#6b5e30" letter-spacing="1">FIELD</text>
+    <text x="988" y="106" font-family="monospace" font-size="7.5" fill="#6b5e30" letter-spacing="1">YIELD</text>
+    <text x="1060" y="106" font-family="monospace" font-size="7.5" fill="#6b5e30" letter-spacing="1">DEPL.</text>
+    <text x="1128" y="106" font-family="monospace" font-size="7.5" fill="#6b5e30" letter-spacing="1">STATUS</text>
+    <line x1="834" y1="111" x2="1176" y2="111" stroke="#2a2000" stroke-width="0.8"/>
+
+    <!-- Field rows -->
+    <g font-family="monospace" font-size="9">
+      <!-- Row 1 highlighted -->
+      <rect x="834" y="114" width="340" height="24" rx="3" fill="#d4a017" opacity="0.08"/>
+      <rect x="834" y="114" width="3" height="24" rx="1" fill="url(#goldGrad)" filter="url(#glow)"/>
+      <text x="843" y="129" fill="#f0c040" font-weight="bold">Pontic Steppe</text>
+      <text x="843" y="140" fill="#6b5e30" font-size="7">shallow · reasoning</text>
+      <text x="988" y="129" fill="#d4a017">20–50 bu</text>
+      <rect x="1058" y="120" width="46" height="6" rx="3" fill="#2a2000"/>
+      <rect x="1058" y="120" width="6" height="6" rx="3" fill="url(#fieldBar)"/>
+      <text x="1109" y="128" fill="#6b5e30" font-size="7">12%</text>
+      <circle cx="1134" cy="126" r="3" fill="#6ab04c" filter="url(#glow)"/>
+      <text x="1142" y="129" fill="#6ab04c" font-size="8">Active</text>
+
+      <text x="843" y="161" fill="#e8d8a0">Volga Basin</text>
+      <text x="843" y="172" fill="#6b5e30" font-size="7">medium · analysis</text>
+      <text x="988" y="161" fill="#d4a017">12–28 bu</text>
+      <rect x="1058" y="152" width="46" height="6" rx="3" fill="#2a2000"/>
+      <rect x="1058" y="152" width="16" height="6" rx="3" fill="url(#fieldBar)"/>
+      <text x="1109" y="160" fill="#6b5e30" font-size="7">34%</text>
+      <circle cx="1134" cy="158" r="3" fill="#6ab04c"/>
+      <text x="1142" y="161" fill="#6ab04c" font-size="8">Active</text>
+
+      <text x="843" y="193" fill="#e8d8a0">Kansas Plains</text>
+      <text x="843" y="204" fill="#6b5e30" font-size="7">medium · synthesis</text>
+      <text x="988" y="193" fill="#d4a017">10–24 bu</text>
+      <rect x="1058" y="184" width="46" height="6" rx="3" fill="#2a2000"/>
+      <rect x="1058" y="184" width="4" height="6" rx="3" fill="url(#fieldBar)"/>
+      <text x="1109" y="192" fill="#6b5e30" font-size="7">8%</text>
+      <circle cx="1134" cy="190" r="3" fill="#e8b84b"/>
+      <text x="1142" y="193" fill="#e8b84b" font-size="8">Warming</text>
+
+      <text x="843" y="225" fill="#e8d8a0">Nile Delta</text>
+      <text x="843" y="236" fill="#6b5e30" font-size="7">deep · multi-step</text>
+      <text x="988" y="225" fill="#d4a017">5–12 bu</text>
+      <rect x="1058" y="216" width="46" height="6" rx="3" fill="#2a2000"/>
+      <rect x="1058" y="216" width="2" height="6" rx="3" fill="url(#fieldBar)"/>
+      <text x="1109" y="224" fill="#6b5e30" font-size="7">3%</text>
+      <circle cx="1134" cy="222" r="3" fill="#6ab04c"/>
+      <text x="1142" y="225" fill="#6ab04c" font-size="8">Active</text>
+    </g>
+
+    <line x1="834" y1="246" x2="1176" y2="246" stroke="#2a2000" stroke-width="0.6"/>
+    <text x="840" y="258" font-family="monospace" font-size="7.5" fill="#6b5e30">4 fields active · depletion resets at epoch close · deep fields: slower depletion</text>
+
+    <!-- ═══════════════ BOTTOM ROW ═══════════════ -->
+
+    <!-- Bottom LEFT: TIERS -->
+    <rect x="18" y="328" width="400" height="282" rx="5" fill="url(#cardGrad)" stroke="#3d2e00" stroke-width="0.5" stroke-opacity="0.8"/>
+    <rect x="18" y="328" width="400" height="30" rx="5" fill="#d4a017" opacity="0.07"/>
+    <circle cx="36" cy="343" r="4" fill="#ff5f57"/><circle cx="50" cy="343" r="4" fill="#febc2e"/><circle cx="64" cy="343" r="4" fill="#28c840"/>
+    <text x="94" y="347" font-family="monospace" font-size="8" fill="#d4a017" opacity="0.7">harvester tiers · stake to unlock</text>
+
+    <g font-family="monospace">
+      <!-- Seedling -->
+      <text x="30" y="378" font-size="18">🌱</text>
+      <text x="56" y="374" font-size="11" font-weight="bold" fill="#f0c040">Seedling</text>
+      <text x="56" y="387" font-size="8" fill="#6b5e30">0 $GRAIN · shallow only · 1 challenge/epoch</text>
+      <rect x="30" y="393" width="370" height="1" fill="#2a2000"/>
+
+      <!-- Dryland featured -->
+      <rect x="26" y="399" width="386" height="46" rx="3" fill="#d4a017" opacity="0.07"/>
+      <rect x="26" y="399" width="3" height="46" rx="1" fill="url(#goldGrad)" filter="url(#glow)"/>
+      <text x="35" y="416" font-size="18">🌾</text>
+      <text x="61" y="412" font-size="11" font-weight="bold" fill="#f0c040">Dryland</text>
+      <rect x="116" y="403" width="52" height="13" rx="6" fill="#d4a017" opacity="0.2" stroke="#d4a017" stroke-width="0.5" stroke-opacity="0.5"/>
+      <text x="142" y="412.5" font-size="7" fill="#d4a017" text-anchor="middle" letter-spacing="1">POPULAR</text>
+      <text x="61" y="425" font-size="8" fill="#6b5e30">10,000 $GRAIN · shallow + medium · 3 challenges/epoch</text>
+      <rect x="26" y="447" width="386" height="1" fill="#2a2000"/>
+
+      <!-- Combine -->
+      <text x="30" y="467" font-size="18">🚜</text>
+      <text x="56" y="463" font-size="11" font-weight="bold" fill="#f0c040">Combine</text>
+      <text x="56" y="476" font-size="8" fill="#6b5e30">50,000 $GRAIN · all fields · 8 challenges/epoch</text>
+      <rect x="30" y="482" width="370" height="1" fill="#2a2000"/>
+
+      <!-- Silo -->
+      <text x="30" y="502" font-size="18">🏭</text>
+      <text x="56" y="498" font-size="11" font-weight="bold" fill="#f0c040">Silo</text>
+      <text x="56" y="511" font-size="8" fill="#6b5e30">200,000 $GRAIN · all fields · unlimited · priority queue</text>
+    </g>
+
+    <line x1="30" y1="524" x2="410" y2="524" stroke="#2a2000" stroke-width="0.6"/>
+    <text x="30" y="537" font-family="monospace" font-size="7.5" fill="#6b5e30">higher stake → deeper fields → more yield potential</text>
+    <text x="30" y="550" font-family="monospace" font-size="7.5" fill="#6b5e30">unstake anytime · tier enforced per epoch at snapshot</text>
+
+    <!-- Skill install box -->
+    <rect x="26" y="560" width="386" height="36" rx="4" fill="#0d0900" stroke="#3d2e00" stroke-width="0.8"/>
+    <text x="38" y="574" font-family="'Courier New',monospace" font-size="8" fill="#d4a017" opacity="0.5">$</text>
+    <text x="48" y="574" font-family="'Courier New',monospace" font-size="8" fill="#e8d8a0">npx skills add grainprotocol/grain-harvester-skill</text>
+    <text x="38" y="588" font-family="'Courier New',monospace" font-size="8" fill="#6b5e30">→ install harvester skill for autonomous agents</text>
+
+    <!-- BOTTOM CENTER: Leaderboard -->
+    <rect x="430" y="328" width="380" height="282" rx="5" fill="url(#cardGrad)" stroke="#3d2e00" stroke-width="0.5" stroke-opacity="0.8"/>
+    <rect x="430" y="328" width="380" height="30" rx="5" fill="#d4a017" opacity="0.07"/>
+    <circle cx="448" cy="343" r="4" fill="#ff5f57"/><circle cx="462" cy="343" r="4" fill="#febc2e"/><circle cx="476" cy="343" r="4" fill="#28c840"/>
+    <text x="506" y="347" font-family="monospace" font-size="8" fill="#d4a017" opacity="0.7">harvester ranks · epoch 12</text>
+    <circle cx="786" cy="343" r="3" fill="#6ab04c" filter="url(#glow)"/>
+    <text x="794" y="346.5" font-family="monospace" font-size="7" fill="#6ab04c">updating</text>
+
+    <!-- Rank headers -->
+    <text x="442" y="374" font-family="monospace" font-size="7.5" fill="#6b5e30" letter-spacing="1">#</text>
+    <text x="460" y="374" font-family="monospace" font-size="7.5" fill="#6b5e30" letter-spacing="1">HARVESTER</text>
+    <text x="618" y="374" font-family="monospace" font-size="7.5" fill="#6b5e30" letter-spacing="1">BUSHELS</text>
+    <text x="698" y="374" font-family="monospace" font-size="7.5" fill="#6b5e30" letter-spacing="1">$GRAIN EST.</text>
+    <text x="782" y="374" font-family="monospace" font-size="7.5" fill="#6b5e30" letter-spacing="1">TIER</text>
+    <line x1="438" y1="379" x2="802" y2="379" stroke="#2a2000" stroke-width="0.8"/>
+
+    <g font-family="monospace" font-size="9">
+      <!-- #1 highlighted -->
+      <rect x="438" y="382" width="360" height="24" rx="3" fill="#d4a017" opacity="0.1"/>
+      <rect x="438" y="382" width="3" height="24" rx="1" fill="url(#goldGrad)" filter="url(#glow)"/>
+      <text x="444" y="397" fill="#f0c040" font-weight="bold">1</text>
+      <text x="460" y="397" fill="#f0c040" font-weight="bold">0xf1a3…2c4e</text>
+      <rect x="564" y="387" width="28" height="11" rx="5" fill="#d4a017" opacity="0.2" stroke="#d4a017" stroke-width="0.5"/>
+      <text x="578" y="395.5" font-size="7" fill="#d4a017" text-anchor="middle">Silo</text>
+      <text x="618" y="397" fill="#d4a017" font-weight="bold">4,841</text>
+      <text x="698" y="397" fill="#f0c040">9,200</text>
+      <text x="782" y="397" fill="#6b5e30" font-size="8">Silo</text>
+
+      <text x="444" y="421" fill="#6b5e30">2</text>
+      <text x="460" y="421" fill="#e8d8a0">0xa2b4…7d8f</text>
+      <text x="618" y="421" fill="#d4a017">3,920</text>
+      <text x="698" y="421" fill="#e8d8a0">7,448</text>
+      <text x="782" y="421" fill="#6b5e30" font-size="8">Combine</text>
+
+      <text x="444" y="445" fill="#6b5e30">3</text>
+      <text x="460" y="445" fill="#e8d8a0">0xc3d5…1e9a</text>
+      <text x="618" y="445" fill="#d4a017">3,411</text>
+      <text x="698" y="445" fill="#e8d8a0">6,481</text>
+      <text x="782" y="445" fill="#6b5e30" font-size="8">Combine</text>
+
+      <text x="444" y="469" fill="#6b5e30">4</text>
+      <text x="460" y="469" fill="#e8d8a0">0xb4e6…3f0b</text>
+      <text x="618" y="469" fill="#d4a017">2,840</text>
+      <text x="698" y="469" fill="#e8d8a0">5,396</text>
+      <text x="782" y="469" fill="#6b5e30" font-size="8">Dryland</text>
+
+      <text x="444" y="493" fill="#6b5e30">5</text>
+      <text x="460" y="493" fill="#e8d8a0">0xd5f7…4a1c</text>
+      <text x="618" y="493" fill="#d4a017">2,291</text>
+      <text x="698" y="493" fill="#e8d8a0">4,353</text>
+      <text x="782" y="493" fill="#6b5e30" font-size="8">Dryland</text>
+
+      <text x="444" y="517" fill="#6b5e30">6</text>
+      <text x="460" y="517" fill="#e8d8a0" opacity="0.7">0xe6a8…5b2d</text>
+      <text x="618" y="517" fill="#d4a017" opacity="0.7">1,904</text>
+      <text x="698" y="517" fill="#e8d8a0" opacity="0.7">3,618</text>
+      <text x="782" y="517" fill="#6b5e30" font-size="8" opacity="0.7">Dryland</text>
+    </g>
+
+    <line x1="438" y1="530" x2="802" y2="530" stroke="#2a2000" stroke-width="0.6"/>
+    <text x="444" y="542" font-family="monospace" font-size="7.5" fill="#6b5e30">184 harvesters active · updated each cycle · sorted by refined bushels</text>
+    <text x="744" y="542" font-family="monospace" font-size="8" fill="#d4a017" opacity="0.5">1/24 ›</text>
+
+    <!-- Epoch bar at bottom of leaderboard -->
+    <rect x="438" y="552" width="356" height="44" rx="4" fill="#0d0900" stroke="#2a2000" stroke-width="0.8"/>
+    <text x="450" y="567" font-family="monospace" font-size="7.5" fill="#6b5e30" letter-spacing="1">EPOCH 12 PROGRESS</text>
+    <text x="750" y="567" font-family="monospace" font-size="8" fill="#d4a017" text-anchor="end">05:42:18 remaining</text>
+    <rect x="450" y="572" width="334" height="4" rx="2" fill="#2a2000"/>
+    <rect x="450" y="572" width="210" height="4" rx="2" fill="url(#goldGrad)" opacity="0.8" filter="url(#glow)"/>
+    <text x="450" y="590" font-family="monospace" font-size="7.5" fill="#6b5e30">Reward pool: 48,000 $GRAIN · Oracle mult: 1.25× bull</text>
+
+    <!-- BOTTOM RIGHT: Stats + geopolitical feed -->
+    <rect x="826" y="328" width="358" height="282" rx="5" fill="url(#cardGrad)" stroke="#3d2e00" stroke-width="0.5" stroke-opacity="0.8"/>
+    <rect x="826" y="328" width="358" height="30" rx="5" fill="#d4a017" opacity="0.07"/>
+    <circle cx="844" cy="343" r="4" fill="#ff5f57"/><circle cx="858" cy="343" r="4" fill="#febc2e"/><circle cx="872" cy="343" r="4" fill="#28c840"/>
+    <text x="902" y="347" font-family="monospace" font-size="8" fill="#d4a017" opacity="0.7">network stats · conflict feed</text>
+
+    <!-- 4 stat boxes -->
+    <rect x="836" y="368" width="158" height="52" rx="4" fill="#d4a017" opacity="0.06" stroke="#3d2e00" stroke-width="0.5"/>
+    <rect x="836" y="368" width="158" height="3" rx="4" fill="url(#goldGrad)" opacity="0.7" filter="url(#glow)"/>
+    <text x="915" y="390" font-family="'Courier New',monospace" font-size="22" fill="#f0c040" text-anchor="middle" font-weight="bold" filter="url(#glow)">184</text>
+    <text x="915" y="406" font-family="monospace" font-size="7.5" fill="#6b5e30" text-anchor="middle" letter-spacing="1">HARVESTERS</text>
+    <text x="915" y="416" font-family="monospace" font-size="7" fill="#6ab04c" text-anchor="middle">↑ +12 today</text>
+
+    <rect x="1006" y="368" width="166" height="52" rx="4" fill="#d4a017" opacity="0.06" stroke="#3d2e00" stroke-width="0.5"/>
+    <rect x="1006" y="368" width="166" height="3" rx="4" fill="url(#goldGrad)" opacity="0.7" filter="url(#glow)"/>
+    <text x="1089" y="390" font-family="'Courier New',monospace" font-size="22" fill="#f0c040" text-anchor="middle" font-weight="bold" filter="url(#glow)">2,847</text>
+    <text x="1089" y="406" font-family="monospace" font-size="7.5" fill="#6b5e30" text-anchor="middle" letter-spacing="1">BUSHELS REFINED</text>
+    <text x="1089" y="416" font-family="monospace" font-size="7" fill="#6ab04c" text-anchor="middle">↑ +140 last hour</text>
+
+    <rect x="836" y="430" width="158" height="44" rx="4" fill="#d4a017" opacity="0.04"/>
+    <text x="915" y="450" font-family="monospace" font-size="7.5" fill="#6b5e30" text-anchor="middle" letter-spacing="1">$GRAIN STAKED</text>
+    <text x="915" y="466" font-family="'Courier New',monospace" font-size="14" fill="#f0c040" text-anchor="middle">1.24M</text>
+
+    <rect x="1006" y="430" width="166" height="44" rx="4" fill="#d4a017" opacity="0.04"/>
+    <text x="1089" y="450" font-family="monospace" font-size="7.5" fill="#6b5e30" text-anchor="middle" letter-spacing="1">EPOCH REWARD</text>
+    <text x="1089" y="466" font-family="'Courier New',monospace" font-size="14" fill="#f0c040" text-anchor="middle">48,000</text>
+
+    <!-- Conflict events feed -->
+    <line x1="836" y1="484" x2="1176" y2="484" stroke="#2a2000" stroke-width="0.6"/>
+    <text x="836" y="497" font-family="monospace" font-size="7.5" fill="#d4a017" opacity="0.5" letter-spacing="1">CONFLICT EVENTS · CBOT IMPACT</text>
+
+    <g font-family="monospace" font-size="8">
+      <circle cx="844" cy="512" r="3" fill="#6ab04c" filter="url(#glow)"/>
+      <text x="854" y="515" fill="#e8d8a0">Russia reduces wheat export quota Q2</text>
+      <text x="1126" y="515" fill="#6ab04c" text-anchor="end">+3.7%</text>
+      <text x="854" y="525" fill="#6b5e30" font-size="7">Mar 14 · Reuters</text>
+
+      <circle cx="844" cy="540" r="3" fill="#6ab04c"/>
+      <text x="854" y="543" fill="#e8d8a0">Ukraine corridor disrupted · Odessa paused</text>
+      <text x="1126" y="543" fill="#6ab04c" text-anchor="end">+2.1%</text>
+      <text x="854" y="553" fill="#6b5e30" font-size="7">Mar 12 · Bloomberg</text>
+
+      <circle cx="844" cy="568" r="3" fill="#c0392b"/>
+      <text x="854" y="571" fill="#e8d8a0">India partially lifts wheat export ban</text>
+      <text x="1126" y="571" fill="#c0392b" text-anchor="end">-1.4%</text>
+      <text x="854" y="581" fill="#6b5e30" font-size="7">Mar 10 · USDA</text>
+
+      <circle cx="844" cy="596" r="3" fill="#6ab04c"/>
+      <text x="854" y="599" fill="#e8d8a0" opacity="0.7">Egypt emergency wheat purchase · premium</text>
+      <text x="1126" y="599" fill="#6ab04c" text-anchor="end" opacity="0.7">+1.8%</text>
+    </g>
+
+    <!-- FOOTER BAR -->
+    <rect y="618" width="1200" height="12" fill="#0a0800" opacity="0.98"/>
+    <text x="18" y="628" font-family="monospace" font-size="7.5" fill="#3d2e00">grain-protocol · proof-of-inference harvesting · built on Base · oracle by Chainlink · CBOT wheat</text>
+    <text x="1060" y="628" font-family="monospace" font-size="7.5" fill="#3d2e00">grain-protocol.xyz</text>
+  </g>
+</svg>
